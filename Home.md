@@ -1,6 +1,6 @@
 Welcome to the JobAssist wiki!
 
-#[[What is Job Assist]]
-#[[Why does one need Job Assist]]
-#[[Next steps after the hackathon]]
-#[[Future Direction]]
+1. [[What is Job Assist]]
+1. [[Why does one need Job Assist]]
+1. [[Next steps after the hackathon]]
+1. [[Future Direction]]
